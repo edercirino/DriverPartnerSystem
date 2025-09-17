@@ -2,7 +2,6 @@ import React from "react";
 import Title from "./components/Title";
 import SubTitle from "./components/SubTitle";
 import FormCustomer from "./components/FormCustomer";
-import Button from "./components/Button";
 import ButtonPnr from "./components/ButtonPnr";
 import PnrPage from "./Pages/PnrPage";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
@@ -18,7 +17,6 @@ function App() {
               <Title />
               <SubTitle />
               <FormCustomer />
-              <Button />
               <ButtonPnr />
             </div>
           }
