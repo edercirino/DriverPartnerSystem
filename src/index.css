@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.input {
+  @apply bg-white mt-2 rounded-sm pl-2 h-10;
+}
+
+.button {
+  @apply border-2 flex-col border-solid rounded-sm;
+}
