@@ -5,11 +5,11 @@ function FormCustomer() {
   const [customerPhoneNumber, setCustomerPhoneNumber] = useState("");
 
   const handleAskAddress = () => {
-    const messageToAskAddress = `Olá ${customerName}.
+    const messageToAskAddress = `Olá ${customerName}. Sou entregador Shopee.
 
-      Sou entregador Shopee e preciso que informe a *QUADRA* e *LOTE* para realizar sua entrega.
+Seu endereço está *INCOMPLETO*, Para seguir com sua entrega preciso que informe a *QUADRA* e *LOTE*, por favor.
       
-      Fico no aguardo, obrigado.`;
+Fico no aguardo, obrigado.`;
 
     const encodedMessage = encodeURIComponent(messageToAskAddress);
 
@@ -21,9 +21,9 @@ function FormCustomer() {
   const handleAskLocation = () => {
     const messageToAskLocation = `Olá ${customerName}.
     
-    Aqui é entregador Shopee. Não consegui localizar seu endereço no mapa.
+Aqui é entregador Shopee. Não consegui localizar seu endereço no mapa.
 
-    Pode me mandar a *LOCALIZAÇÃO*, por favor?`;
+Pode me mandar a *LOCALIZAÇÃO*, por favor?`;
 
     const encodedMessage = encodeURIComponent(messageToAskLocation);
 
@@ -45,15 +45,15 @@ function FormCustomer() {
     <div className="pt-2 text-center">
       <input
         type="text"
-        name="customerName"
-        id="customerName"
+        value={customerName}
+        onChange={(e) => setCustomerName(e.target.value)}
         placeholder="Nome do Comprador"
         className="input block mx-auto"
       />
       <input
         type="tel"
-        name="customerPhoneNumber"
-        id="customerPhoneNumber"
+        value={customerPhoneNumber}
+        onChange={(e) => setCustomerPhoneNumber(e.target.value)}
         placeholder="Telefone do Comprador"
         className="input block mx-auto"
       />
