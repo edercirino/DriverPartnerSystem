@@ -12,7 +12,7 @@ function Buttons() {
       <button className="button block mx-auto text-white mb-2 h-16 w-full">
         Abir Conversa
       </button>
-      <button className="button block mx-auto text-white mb-2 h-16 w-full">
+      <button className="button block mx-auto text-white mb-2 h-16 w-full bg-red-600">
         Limpar Campos
       </button>
     </div>
